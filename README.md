@@ -95,6 +95,6 @@ go run ./cmd
 
 ## Tech stack
 
-- Go 1.21
+- Go 1.25
 - Fiber v2
 - Docker
