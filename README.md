@@ -76,14 +76,14 @@ Greedy algorithm that maximizes payout while respecting:
 
 ```bash
 go mod download
-go run ./cmd/optimizer
+go run ./cmd
 ```
 
 ## Project structure
 
 ```
 .
-├── cmd/optimizer/main.go      # Entry point
+├── cmd/main.go                # Entry point
 ├── internal/
 │   ├── handlers/              # HTTP handlers
 │   ├── models/                # Data models

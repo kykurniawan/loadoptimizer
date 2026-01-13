@@ -9,7 +9,7 @@ RUN go mod download
 
 COPY . .
 
-RUN CGO_ENABLED=0 GOOS=linux go build -o optimizer ./cmd/optimizer
+RUN CGO_ENABLED=0 GOOS=linux go build -o optimizer ./cmd
 
 # Stage 2: Build the final Docker image
 FROM alpine:latest
